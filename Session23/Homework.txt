@@ -1,0 +1,6 @@
+1. Prepare for project showcase --> Rock Paper Scissor Game
+
+How it will happen : 
+1. Firstly you will be explaing the game rules & then showing the output 
+2. And you need tell your parents about technical things like conditional statement if, else --> practical 
+3. I will be asking you the questions
