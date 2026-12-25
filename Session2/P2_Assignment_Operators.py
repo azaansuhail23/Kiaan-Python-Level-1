@@ -1,16 +1,16 @@
 x=10
-x+=1
-print(x)
+x+=1 #x=x+1
+print("x=",x)
 
 y=10
-y-=5
-print(y)
+y-=5 #y=y-5
+print("y=",y)
 
 z=10
 z*=10  # z= z * 10 
-print(z)
+print("z=",z)
 
 p=10
-p/=5
-print(p)
+p/=5 #p=p/5
+print("p=",p)
 
